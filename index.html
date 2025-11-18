@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+ <!-- css add -->
+
+ <link rel="stylesheet" href="./style/style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+ rel="stylesheet">
+
+  <!-- Tailwind Config to enable Manrope -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            manrope: ["Manrope", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+
+  <title>Tea-shope</title>
+</head>
+
+<body >
+<!-- 
+  Banner section -->
+<section class="flex flex-col-reverse md:flex-col lg:flex-row items-center justify-center 
+                space-y-10 md:space-y-10 lg:space-y-0 lg:space-x-40 w-11/12 mx-auto mt-[40px] ">
+
+ <div class="leftdiv text-center md:text-left lg:text-left">
+  <h1 class="font-bold text-[30px] md:text-[50px] lg:text-[80px] leading-tight">
+    It's good <br>
+    tea time at The <br> Tea House
+  </h1>
+  <p class="mt-6 md:mt-8 mb-8 max-w-md mx-auto md:mx-0">
+    Tea and Botanical Solutions Supplier Give Optimum Satisfaction To Your Taste Buds
+  </p>
+
+  <button class="bg-gradient-to-r from-[#FF0000] to-[#FF8938] text-white px-8 py-4 rounded-md font-bold">Explore More</button>
+ </div>
+ <div class="rightdiv mt-10 md:mt-12 lg:mt-20 relative inline-block">
+  
+  <img class="h-[200px] md:h-[300px] lg:h-[428px]" src="./images/banner.png" alt="">
+  
+
+    <div class="bg-white shadow-lg px-10 py-8 w-[255px] h-[100px] absolute bottom-2 left-2 rounded-md hidden md:block">
+      <h1 class="font-bold text-xl md:text-2xl ">5.00</h1>
+      <p>Trust pilot ratting</p>
+    </div>
+  </div>
+  
+
+ </div>
+</section>
+
+<!-- main section -->
+
+<section class="w-11/12 mx-auto mt-[100px] ">
+
+  <h1 class="text-center text-2xl  lg:text-[45px] font-bold">Our Featured Products</h1>
+  <p class="text-center mt-8 ">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form <br>
+  by injected humour, or randomised words which don't look even slightly believable.</p>
+
+
+<div class="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 w-11/12 mx-auto  ">
+
+  <!-- CARD 1 -->
+  <div class="bg-gradient-to-r from-[#F4F4F4] to-[#F4F4F4] rounded-xl pt-10 pb-6 px-6 text-center">
+    <img class="mx-auto h-[150px]" src="./images/tea-1.png" alt="">
+    <h2 class="mt-5 font-bold text-xl">Milk Tea</h2>
+    <p class="text-gray-600 mt-2">Creamer could be replaced by fresh milk</p>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="bg-gradient-to-r from-[#F4F4F4] to-[#F4F4F4] rounded-xl pt-10 pb-6 px-6 text-center">
+    <img class="mx-auto h-[150px]" src="./images/tea-2.png" alt="">
+    <h2 class="mt-5 font-bold text-xl">Black Tea</h2>
+    <p class="text-gray-600 mt-2">Creamer could be replaced by fresh milk</p>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="bg-gradient-to-r from-[#F4F4F4] to-[#F4F4F4] rounded-xl pt-10 pb-6 px-6 text-center">
+    <img class="mx-auto h-[150px]" src="./images/tea-3.png" alt="">
+    <h2 class="mt-5 font-bold text-xl">Lemon Tea</h2>
+    <p class="text-gray-600 mt-2">Creamer could be replaced by fresh milk</p>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="bg-gradient-to-r from-[#F4F4F4] to-[#F4F4F4] rounded-xl pt-10 pb-6 px-6 text-center">
+    <img class="mx-auto h-[150px]" src="./images/tea-4.png" alt="">
+    <h2 class="mt-5 font-bold text-xl">Green Tea</h2>
+    <p class="text-gray-600 mt-2">Creamer could be replaced by fresh milk</p>
+  </div>
+
+</div>
+</section>
+
+<!-- <section class="w-11/12 mx-auto mt-[100px] ">
+
+  <div class="parent flex-col  lg:flex-row justify-center  lg:w-11/12 mx-auto space-x-10">
+    <div class="leftside grid grid-cols-2 lg: w-1/2 grid-rows-3 gap-4 h-[550px] ">
+     
+      <div class="firstdiv bg-gradient-to-r from-[#FF0000] to-[#FF8938] opacity-10 rounded-lg ">
+       
+      </div>
+      <div class="2nddiv row-span-2 bg-[#E6A6231A] flex justify-center items-center rounded-lg">
+        <img src="./images/fresh-1.png" alt="">
+      </div>
+      <div class="3rddiv bg-[#E6A623]/10 row-span-2 flex justify-center items-center rounded-lg">
+        <img src="./images/fresh-2.png" alt="">
+      </div>
+      <div class="4thdiv bg-gradient-to-r from-[#D9D9D9FF] to-[#FFFFFF00] rounded-lg">
+        
+      </div>
+
+    </div>
+
+
+
+    <div class="rightside w-1/2 space-y-10 h-full">
+      <h1 class="text-5xl font-bold">Great Tea, Freshly <br> Presented</h1>
+
+      <p class="mt-10">The meaning of gong cha is chanese is to provide the best tea to emperor from all possessions . It represents the
+      highest quality and self expectation. Establishing in 2006, Gong cha had been deeply appreciated by its custoers because
+      of good words of mouth and unique customized service orginated from Taiwan.</p>
+
+      <h5 class="font-bold">Unique Taste</h5>
+
+      <p>A Unique and different style from other teapots gives a luxurious and minimalist impression</p>
+
+      <h5 class="font-bold">Premium Quality</h5>
+      <p>Premium Quality that makes tea more elegant and more durable when you use it.</p>
+    </div>
+  </div>
+
+</section> -->
+
+<!-- grid section -->
+
+<section class="w-11/12 mx-auto mt-[100px]">
+
+  <div class="parent flex flex-col lg:flex-row justify-center w-11/12 mx-auto gap-10">
+
+    <!-- LEFT SIDE -->
+    <div class="leftside grid grid-cols-2 grid-rows-3 gap-4 h-[450px] lg:h-[550px] w-full lg:w-1/2">
+
+      <div class="firstdiv bg-gradient-to-r from-[#FF0000] to-[#FF8938] opacity-10 rounded-lg"></div>
+
+      <div class="seconddiv row-span-2 bg-[#E6A6231A] flex justify-center items-center rounded-lg">
+        <img src="./images/fresh-1.png" class="w-3/4 md:w-auto" alt="">
+      </div>
+
+      <div class="thirddiv bg-[#E6A623]/10 row-span-2 flex justify-center items-center rounded-lg">
+        <img src="./images/fresh-2.png" class="w-3/4 md:w-auto" alt="">
+      </div>
+
+      <div class="fourthdiv bg-gradient-to-r from-[#D9D9D9FF] to-[#FFFFFF00] rounded-lg"></div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="rightside mt-10  w-full lg:w-1/2 lg:-mt-2 space-y-6">
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+        Great Tea, Freshly <br> Presented
+      </h1>
+
+      <p>
+        The meaning of gong cha is Chinese is to provide the best tea to emperor from all possessions.
+        It represents the highest quality and self expectation...
+      </p>
+
+      <h5 class="font-bold">Unique Taste</h5>
+      <p>A Unique and different style from other teapots gives a luxurious and minimalist impression</p>
+
+      <h5 class="font-bold">Premium Quality</h5>
+      <p>Premium Quality that makes tea more elegant and more durable when you use it.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Critical section -->
+
+<!-- <section class="w-11/12 mx-auto mt-[100px] h-[500px]  ">
+<div class="w-11/12 mx-auto flex bg-gradient-to-r from-[#FF8938] to-[#FF0000] p-8 rounded-md ">
+  <div class="lfetdiv w-1/2 h-[500px]   flex justify-center items-center  ">
+   
+    <div class="space-y-5 p-10">
+      <h1 class="text-[45px] font-bold text-white">Meet Our Super <br> Clients</h1>
+
+      <p class="text-white">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form,
+      by injected humour, or randomised words which don't look even slightly believable.</p>
+
+      <button class="w-[139px] h-[56px] bg-white font-bold text-[#FF8938] rounded-lg">Show All</button>
+    </div>
+
+  </div>
+  <div class="rightdiv w-1/2 h-[500px] relative ">
+    <div class="1st w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute top-[25%] z-10">
+     <p>We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+     <div>
+    <h5 class="font-bold">Ilham Yuda</h5>
+    <p>Businessman</p>
+     </div>
+      <div class="absolute -top-[40px] -left-[25px] p-1  border rounded-full bg-white">
+        <img src="./images/client.png" alt="">
+      </div>
+
+    </div>
+
+    <div class="2nd w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute top-[5%] left-[30%] opacity-20">
+     <p>We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+     <div>
+    <h5 class="font-bold">Ilham Yuda</h5>
+    <p>Businessman</p>
+     </div>
+      <div class="absolute -top-[40px] -left-[25px] p-1  border rounded-full bg-white">
+        <img src="./images/client.png" alt="">
+      </div>
+
+    </div>
+    <div class="3rd w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute top-[50%] left-[30%] opacity-20">
+     <p>We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+     <div>
+    <h5 class="font-bold">Ilham Yuda</h5>
+    <p>Businessman</p>
+     </div>
+      <div class="absolute -top-[40px] -left-[25px] p-1  border rounded-full bg-white">
+        <img src="./images/client.png" alt="">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</section> -->
+
+<section class="w-11/12 mx-auto mt-[100px]">
+  <div class="w-11/12 mx-auto flex flex-col lg:flex-row bg-gradient-to-r from-[#FF8938] to-[#FF0000] p-8 rounded-md">
+
+    <!-- Left -->
+    <div class="lfetdiv w-full lg:w-1/2 flex justify-center items-center mb-10 lg:mb-0">
+      <div class="space-y-5 p-5 lg:p-10 text-center lg:text-left">
+        <h1 class="text-[35px] lg:text-[45px] font-bold text-white">
+          Meet Our Super <br class="hidden lg:block"> Clients
+        </h1>
+
+        <p class="text-white">
+          There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in
+          some
+          form by injected humour.
+        </p>
+
+        <button class="w-[139px] h-[56px] bg-white font-bold text-[#FF8938] rounded-lg mx-auto lg:mx-0">
+          Show All
+        </button>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="rightdiv w-full lg:w-1/2 relative h-[500px]">
+
+      <!-- Middle Card (Top in mobile) -->
+      <div class="w-[85%] lg:w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute
+                  top-[5%] left-[60%] -translate-x-1/2 opacity-20 lg:opacity-20">
+        <p>We are providing the best home insurance services…</p>
+        <div>
+          <h5 class="font-bold">Ilham Yuda</h5>
+          <p>Businessman</p>
+        </div>
+        <div class="absolute -top-[40px] -left-[25px] p-1 border rounded-full bg-white">
+          <img src="./images/client.png" alt="">
+        </div>
+      </div>
+
+      <!-- Main Card -->
+      <div class="w-[85%] lg:w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute
+                  top-[30%] left-[50%] -translate-x-1/2 z-10">
+        <p>We are providing the best home insurance services…</p>
+        <div>
+          <h5 class="font-bold">Ilham Yuda</h5>
+          <p>Businessman</p>
+        </div>
+        <div class="absolute -top-[40px] -left-[25px] p-1 border rounded-full bg-white">
+          <img src="./images/client.png" alt="">
+        </div>
+      </div>
+
+      <!-- Bottom Card -->
+      <div class="w-[85%] lg:w-[70%] h-[210px] bg-white rounded-md p-9 space-y-4 absolute
+                  top-[55%] left-[60%] -translate-x-1/2 opacity-20 lg:opacity-20">
+        <p>We are providing the best home insurance services…</p>
+        <div>
+          <h5 class="font-bold">Ilham Yuda</h5>
+          <p>Businessman</p>
+        </div>
+        <div class="absolute -top-[40px] -left-[25px] p-1 border rounded-full bg-white">
+          <img src="./images/client.png" alt="">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- <section class="w-11/12 mx-auto mt-[100px]">
+  
+    <h1 class="text-center text-2xl font-bold lg:text-5xl ">News & Events</h1>
+    <p class="text-center mt-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some
+      form ,<br>
+      by injected humour, or randomised words which don't look even slightly believable.</p>
+ 
+  <div class="card lg:w-11/12 mx-auto mt-[50px] lg:grid grid-cols-3 gap-3 ">
+
+    <div class="card1 border border-red-400 h-[400px] w-[350px] rounded-md">
+    <div class="p-4 space-y-3">
+      <img src="./images/news-1.png" alt="">
+      <p>Feb 05, 2027</p>
+      <h5 class="font-bold">Collecting 8 points for <br> discount</h5>
+      <p>There are many variations of passages of Lorem Ipsum available.</p>
+      <h5 class="font-bold">Learn More</h5>
+    </div>
+    
+   
+    </div>
+    <div class="card1 border border-red-400 h-[400px] w-[350px] rounded-md">
+    <div class="p-4 space-y-3">
+      <img src="./images/news-1.png" alt="">
+      <p>Feb 05, 2027</p>
+      <h5 class="font-bold">Collecting 8 points for <br> discount</h5>
+      <p>There are many variations of passages of Lorem Ipsum available.</p>
+      <h5 class="font-bold">Learn More</h5>
+    </div>
+    
+   
+    </div>
+    <div class="card1 border border-red-400 h-[400px] w-[350px] rounded-md">
+    <div class="p-4 space-y-3">
+      <img src="./images/news-1.png" alt="">
+      <p>Feb 05, 2027</p>
+      <h5 class="font-bold">Collecting 8 points for <br> discount</h5>
+      <p>There are many variations of passages of Lorem Ipsum available.</p>
+      <h5 class="font-bold">Learn More</h5>
+    </div>
+    
+   
+    </div>
+
+  </div>
+</section> -->
+
+
+<section class="w-11/12 mx-auto mt-[100px]">
+
+  <!-- Heading -->
+  <h1 class="text-center text-2xl font-bold lg:text-5xl">News & Events</h1>
+  <p class="text-center mt-5">
+    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some
+    form, by injected humour or randomised words.
+  </p>
+
+  <!-- Cards Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center mt-[50px]">
+
+    <!-- Card 1 -->
+    <div class="border border-red-400 rounded-md w-[90%] sm:w-[350px] h-[430px] bg-white">
+      <div class="p-4 space-y-3">
+        <img src="./images/news-1.png" alt="News 1" class="w-full h-48 object-cover rounded-md">
+        <p class="text-sm text-gray-500">Feb 05, 2027</p>
+        <h5 class="font-bold text-lg">Collecting 8 points for <br> discount</h5>
+        <p class="text-gray-600">There are many variations of passages of Lorem Ipsum available.</p>
+        <h5 class="font-bold text-blue-500 cursor-pointer">Learn More</h5>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="border border-red-400 rounded-md w-[90%] sm:w-[350px] h-[430px] bg-white">
+      <div class="p-4 space-y-3">
+        <img src="./images/news-2.png" alt="News 2" class="w-full h-48 object-cover rounded-md">
+        <p class="text-sm text-gray-500">Feb 06, 2027</p>
+        <h5 class="font-bold text-lg">New Offers on <br> Summer Collection</h5>
+        <p class="text-gray-600">There are many variations of passages of Lorem Ipsum available.</p>
+        <h5 class="font-bold text-blue-500 cursor-pointer">Learn More</h5>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="border border-red-400 rounded-md w-[90%] sm:w-[350px] h-[430px] bg-white">
+      <div class="p-4 space-y-3">
+        <img src="./images/news-3.png" alt="News 3" class="w-full h-48 object-cover rounded-md">
+        <p class="text-sm text-gray-500">Feb 07, 2027</p>
+        <h5 class="font-bold text-lg">Special Discounts for Members</h5>
+        <p class="text-gray-600">There are many variations of passages of Lorem Ipsum available.</p>
+        <h5 class="font-bold text-blue-500 cursor-pointer">Learn More</h5>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="w-full bg-black mt-[80px] py-[60px]">
+
+  <!-- Text Section -->
+  <div class="flex justify-center items-center px-4">
+    <div class="mt-10 max-w-3xl">
+      <h1 class="text-[#DAA520] font-bold text-3xl md:text-5xl text-center">
+        Let’s enjoy our delicious juice items!
+      </h1>
+
+      <p class="font-medium text-base md:text-xl text-center text-white mt-5 leading-relaxed">
+        All our juices and teas are made from fresh and organic ingredients, creating a refreshing and mood-boosting
+        experience. <br>
+        Please enter your email to stay updated and receive exciting offers whenever our campaigns run. 💖💖
+      </p>
+    </div>
+  </div>
+
+  <!-- Input + Button Section -->
+  <div class="w-11/12 mx-auto mt-10">
+    <div class="relative w-full flex justify-center">
+
+      <!-- Input -->
+      <input class="w-full md:w-[30%] px-[20px] py-[15px] rounded-full" type="text" placeholder="Enter your email">
+
+      <!-- Button inside input -->
+      <button
+        class="absolute right-2 top-1/2 -translate-y-1/2 md:right-[36%] px-[20px] py-[10px] rounded-full bg-[#FF8938] font-bold text-white">
+        Join With
+      </button>
+
+    </div>
+  </div>
+<p class="text-center text-white mt-10 text-sm opacity-70">
+  A Project by Md Imran — All rights reserved.
+</p>
+
+</footer>
+
+
+</body>
+
+</html>
